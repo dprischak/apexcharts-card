@@ -12,7 +12,7 @@ import {
   HistoryPoint,
   minmax_type,
 } from './types';
-import { handleAction, HomeAssistant } from 'custom-card-helpers';
+import { handleAction, HomeAssistant, LovelaceCardEditor } from 'custom-card-helpers';
 import localForage from 'localforage';
 import * as pjson from '../package.json';
 import {
@@ -1596,6 +1596,11 @@ class ChartsCard extends LitElement {
       min_rows: 2,
       min_columns: 6,
     };
+  }
+
+  static async getConfigElement(): Promise<LovelaceCardEditor> {
+    await import('./apexcharts-card-editor');
+    return document.createElement('apexcharts-card-editor') as LovelaceCardEditor;
   }
 
   static getStubConfig(hass: HomeAssistant, entities: string[], entitiesFallback: string[]) {

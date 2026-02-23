@@ -119,6 +119,17 @@ This diagram shows how your data goes through all the steps allowed by this card
 
 ## Using the card
 
+### Visual editor
+
+The card now exposes a Lovelace visual editor for common options:
+
+* General settings (`chart_type`, `graph_span`, `update_interval`, `update_delay`, layout and locale)
+* Header settings (`show`, `title`, `show_states`, `colorize_states`, `floating`)
+* Series management (add/remove series, set `entity`, `name`, `type`, `color`, `yaxis_id`, `group_by`, `transform`, `data_generator`)
+* Y-axis management (add/remove axis, set `id`, `min`, `max`, `decimals`, `align_to`, `show`, `opposite`)
+
+Advanced chart options are still available through the raw configuration (`apex_config` and any unsupported fields).
+
 ### Main Options
 
 :warning: Since this card is in its debut, you should expect breaking changes moving forward. :warning:
